@@ -3,6 +3,7 @@ const { log } = require("console")
 
 test("Select value from Dropdown",async function({page}){
 
+    console.log("dropdown test")
 await page.goto("https://omayo.blogspot.com/")
 
 /*
